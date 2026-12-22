@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-apigateway-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-aws-apigateway-policies/issues/15)) ([ca221ca](https://github.com/compliance-framework/plugin-aws-apigateway-policies/commit/ca221ca23b8a4d76e4e01173cf81c774173a6489))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-apigateway-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
